@@ -14,8 +14,11 @@ SolicitudesApp v0.1 includes:
 * View request details.
 * A validating, aproving or rejecting system for high level users.
 * User management.
-* File attachment.
+* Optional file attachment.
 * Admin Panel.
+* Possibility to write comments.
+* Check and modify the request status.
+* Costs table to keep track of all the costs of the fabrication process.
 
 
 ## Instalation
